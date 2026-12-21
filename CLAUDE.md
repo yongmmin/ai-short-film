@@ -39,4 +39,4 @@
 - 렌더가 끝나면 `shots.json`의 해당 장면 `previz.status`를 `done`으로 바꾼다.
 
 ## 기록
-- 단계가 끝날 때마다 `README.md`의 기록 표에 한 줄 추가한다.
+- 단계가 끝날 때마다 `README.ko.md`의 기록 표에 한 줄 추가한다.
