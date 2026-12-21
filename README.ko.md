@@ -78,3 +78,8 @@ python3 05-final/build_final.py
 | 2026-12-21 | 프리비즈 수정 | Blender 5.2 EEVEE + ffmpeg-full | 0 | 자막, s08 결말 구도, s06 리듬, s03 숨은 시선, 손전등 빛 번짐, 1인칭 멈춤 |
 | 2026-12-21 | 키프레임·영상·합본 | Google Flow + ffmpeg | Flow 무료 크레딧 138 | 키프레임 14장, 영상 11테이크, 60초 1차 합본 |
 | 2026-12-21 | 재촬영 (연결 수정) | Google Flow (첫·끝 프레임 지정) + ffmpeg | Flow 무료 크레딧 70 | s02·s05·s06·s07·s08 재생성, s07 사진 클로즈업, s08 쾅 닫힘과 암전 |
+
+## 라이선스
+
+- 코드(`*.py`, `*.sh`): [MIT](LICENSE)
+- 영상, 이미지, 스토리, 프롬프트: [CC BY 4.0](LICENSE-MEDIA.md) — "Time Capsule by yongmmin"과 이 저장소 링크를 표기하면 자유롭게 쓸 수 있습니다.

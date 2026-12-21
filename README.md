@@ -71,4 +71,9 @@ Graded takes and the full-quality masters are not committed (too large); the com
 
 Made with free plans, so the clips carry the Flow watermark. Docs and prompts inside the folders are mostly in Korean.
 
+## License
+
+- Code (`*.py`, `*.sh`): [MIT](LICENSE)
+- Videos, images, story and prompts: [CC BY 4.0](LICENSE-MEDIA.md) — credit "Time Capsule by yongmmin" with a link to this repo.
+
 If this pipeline is useful to you, a ⭐ helps others find it.
